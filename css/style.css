@@ -336,7 +336,7 @@
 }
 
 .sakura {
-	background: #FF007F;
+	background: #BD84A1;
 	pointer-events: none;
 	position: absolute
 }
@@ -376,7 +376,8 @@ img {
 	font-style: normal;
 	font-size: 60px;
 	margin: 32px 0;
-	color: #674ea7;
+	/*color: #674ea7;*/
+	color: #606060;
 }
 
 .title h2 {
@@ -386,7 +387,7 @@ img {
 	margin: 0;
 	padding: 0;
 	font-size: 24px;
-	color: #e25c67;
+	color: #606060;
 	line-height: 1;
 }
 
@@ -405,12 +406,12 @@ img {
 	text-transform: uppercase;
 	letter-spacing: 5px;
 	font-size: 24px;
-	color: #674ea7;
+	color: #5F7A48 ;
 	margin-top: 5px;
 }
 
 .title p {
-	color: #564861;
+	color: #8A0000  ;
 	margin: 30px 0 20px;
 	text-transform: uppercase;
 	letter-spacing: 3px;
@@ -445,7 +446,8 @@ body {
 	/* height: 100vh;
     width: 100%; */
 	flex-direction: column;
-	background-color: #E3DCCD;
+	/* background-color: #E3DCCD; Original*/
+	background-color: #8DB7C2;
 }
 
 .title {

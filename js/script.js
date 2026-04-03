@@ -14,7 +14,7 @@ $(document).on('click', function(){
     document.getElementById("my_audio").play();
 });
 
-var countDownDate = new Date("May 05, 2026 11:00:00").getTime();
+var countDownDate = new Date("Sep 17, 2026 11:00:00").getTime();
 
 var x = setInterval(function() {
     var now = new Date().getTime();
