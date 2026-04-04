@@ -1,54 +1,42 @@
-# Digital Wedding Invitation
+# 💍 Invitación de Boda - Erika & Humberto
 
-![Project Screenshot](./assets/img/wedding-invitation.png)
+<img width="1897" height="853" alt="Captura de pantalla" src="https://github.com/user-attachments/assets/0481db3a-4fd4-48ac-9717-11617b82e7e1" />
 
-## Overview
-Digital Wedding Invitation is an open-source project that provides a visually appealing, customizable, and interactive wedding invitation webpage. It incorporates countdown timers, animations, and media integration to make the event memorable and engaging.
+## DEMO ##
 
-## Features
-- Elegant design with floral decorations and animations.
-- Real-time countdown timer until the wedding day.
-- Interactive elements for venue directions and invitation card download.
-- Fully responsive for mobile and desktop views.
+https://lovecraftiancode.github.io/Weddinginvitation/
 
-## Libraries and Dependencies
-This project uses the following technologies:
-- **HTML5, CSS3, and JavaScript**: Core technologies for structure, styling, and interactivity.
-- **Font Awesome**: For beautiful icons.
-- **Google Fonts**: For custom font styles.
-- **SweetAlert**: For dynamic alerts.
+### ✨ Características
 
-## Installation
-To run this project locally, follow these steps:
+- 🌸 **Efecto de pétalos de sakura** (flores cayendo)
+- 🎵 **Música de fondo** (se activa al hacer clic)
+- ⏰ **Cuenta regresiva** para el gran día
+- 📱 **Diseño responsive** (se ve bien en celular, tablet y computadora)
+- 🗺️ **Enlace a Google Maps** para la ubicación
+- 📄 **Descarga de invitación en PDF**
+- 💬 **Contacto directo por WhatsApp y teléfono**
+- 🎉 **Alerta de bienvenida** al cargar la página
 
-1. Clone the repository:
+## Cómo verlo en local
+**Clonar el repositorio:**
    ```bash
-   git clone https://github.com/cybertiwari/WeddingInvitation.git
-   ```
+   git clone https://github.com/LovecraftianCode/Weddinginvitation.git
+```
+## Tecnologías utilizadas
+| Tecnología | Uso |
+|------------|-------------|	
+| HTML5 | Estructura |
+| CSS3 | Estilos y animaciones |
+| JavaScript | Lógica interactiva |
+| jQuery | Manipulación del DOM |
+| jQuery-Sakura | Efecto de pétalos |
+| SweetAlert | Alerta de bienvenida |
+| Font Awesome | Iconos |
 
-2. Navigate to the project directory:
-   ```bash
-   cd WeddingInvitation
-   ```
-
-3. Open the `index.html` file using any local server (e.g., Python HTTP server):
-   ```bash
-   python -m http.server
-   ```
-   Alternatively, use tools like [VS Code Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer).
-
-4. Open the project in your browser at `http://localhost:8000` (or the port specified by your server).
-
-## Usage
-- Open the project in a web browser.
-- View the countdown timer and interactive invitation design.
-- Click on venue and download options for more details.
-
-## Contributing
-Contributions are welcome! Submit issues or pull requests to enhance the project.
+##  Agradecimientos
+- Plantilla original de cybertiwari
+- Librería jQuery-Sakura
+- Fuentes de Google Fonts
 
 ## License
 This project is licensed under the [MIT License](https://github.com/cybertiwari/WeddingInvitation/blob/master/LICENSE).
-
-## Repository Link
-[Digital Wedding Invitation GitHub Repository](https://github.com/cybertiwari/WeddingInvitation)
