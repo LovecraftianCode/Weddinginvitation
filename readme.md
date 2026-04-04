@@ -2,6 +2,10 @@
 
 <img width="1897" height="853" alt="Captura de pantalla" src="https://github.com/user-attachments/assets/0481db3a-4fd4-48ac-9717-11617b82e7e1" />
 
+## DEMO ##
+
+https://lovecraftiancode.github.io/Weddinginvitation/
+
 ### ✨ Características
 
 - 🌸 **Efecto de pétalos de sakura** (flores cayendo)
@@ -13,7 +17,7 @@
 - 💬 **Contacto directo por WhatsApp y teléfono**
 - 🎉 **Alerta de bienvenida** al cargar la página
 
-## 🚀 Cómo verlo en local
+## Cómo verlo en local
 **Clonar el repositorio:**
    ```bash
    git clone https://github.com/LovecraftianCode/Weddinginvitation.git
