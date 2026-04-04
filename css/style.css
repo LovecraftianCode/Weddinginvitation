@@ -499,19 +499,19 @@ body {
 }
 
 .days {
-	background: linear-gradient(90deg, #b33a46, #9b313c);
+	background: linear-gradient(90deg, #E3DCCD, #5F7A48);
 }
 
 .hours {
-	background: linear-gradient(90deg, #a7c3cd, #90a9b2);
+	background: linear-gradient(90deg, #E3DCCD, #606060);
 }
 
 .minutes {
-	background-color: #874562;
+	background: linear-gradient(90deg, #E3DCCD, #8DB7C2);
 }
 
 .seconds {
-	background-color: #145689;
+	background: linear-gradient(90deg, #E3DCCD, #145689);
 }
 
 .date {
